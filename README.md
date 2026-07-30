@@ -1,9 +1,9 @@
-<!-- Banner GIF -->
-<p align="center">
-  <img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="800"/>
-</p>
 
 <h1 align="center">Hi 👋, I'm Anand Jadhav</h1>
+📑 About Me:
+MCA GRADUATE | FULL-STACK JAVA DEVELOPER
+
+
 
 <h3 align="center">
 Full Stack Java Developer | MCA Student | Spring Boot & React Enthusiast
