@@ -6,9 +6,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=00C7FF&center=true&vCenter=true&width=750&lines=Full+Stack+Java+Developer;Spring+Boot+Developer;React+Developer;Always+Learning+New+Technologies" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AnandJadhav755&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+
 
 ---
 
